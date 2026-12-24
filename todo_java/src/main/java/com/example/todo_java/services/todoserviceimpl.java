@@ -8,6 +8,8 @@ import org.springframework.web.server.ResponseStatusException;
 import com.example.todo_java.dto.todorequest;
 import com.example.todo_java.model.todo_model;
 import com.example.todo_java.repository.todorepository;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 
 @Service
 public class todoserviceimpl implements todoservice {
@@ -52,6 +54,10 @@ public class todoserviceimpl implements todoservice {
         todoRepository.delete(todo);
         
 
+    }
+    @Override
+    public Page<todo_model> pagination(Pageable pageable){
+        return todoRepository.findAll(pageable);
     }
                
     
