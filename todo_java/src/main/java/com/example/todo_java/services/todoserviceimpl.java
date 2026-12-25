@@ -1,6 +1,8 @@
 package com.example.todo_java.services;
 import java.util.List;
 
+import org.springframework.cache.annotation.CacheEvict;
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
@@ -34,12 +36,20 @@ public class todoserviceimpl implements todoservice {
     }
 
     @Override
+    @Cacheable(
+        cacheNames = "TodobyId",
+        key = "#p0"
+    )
     public todo_model getTodoById(Long id) {
         return todoRepository.findById(id).orElseThrow(
                 () -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Todo not found"));
     }
+    
+    
+   
 
     @Override
+    @CacheEvict(cacheNames="updateTodobyId",key="#p0")
     public todo_model updateTodo(Long id, todorequest request) {
         todo_model todo = getTodoById(id);
         todo.setTitle(request.title());
@@ -49,6 +59,7 @@ public class todoserviceimpl implements todoservice {
     }
 
     @Override 
+    @CacheEvict(cacheNames="deleteTodobyId",key="#p0")
     public void deletetodo(Long id){
         todo_model todo=getTodoById(id);
         todoRepository.delete(todo);

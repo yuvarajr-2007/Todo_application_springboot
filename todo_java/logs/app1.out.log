@@ -1,0 +1,46 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-25T12:11:54.850+05:30  INFO 6244 --- [todo_java] [           main] c.example.todo_java.TodoJavaApplication  : Starting TodoJavaApplication v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 6244 (D:\system_design\todo_java\target\todo_java-0.0.1-SNAPSHOT.jar started by Yuvaraj in D:\system_design\todo_java)
+2026-12-25T12:11:54.860+05:30  INFO 6244 --- [todo_java] [           main] c.example.todo_java.TodoJavaApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-12-25T12:11:57.075+05:30  INFO 6244 --- [todo_java] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-25T12:11:57.079+05:30  INFO 6244 --- [todo_java] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-25T12:11:57.397+05:30  INFO 6244 --- [todo_java] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 296 ms. Found 1 JPA repository interface.
+2026-12-25T12:11:57.448+05:30  INFO 6244 --- [todo_java] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-25T12:11:57.452+05:30  INFO 6244 --- [todo_java] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-25T12:11:57.483+05:30  INFO 6244 --- [todo_java] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.todo_java.repository.todorepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-12-25T12:11:57.485+05:30  INFO 6244 --- [todo_java] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-12-25T12:11:59.370+05:30  INFO 6244 --- [todo_java] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-25T12:11:59.419+05:30  INFO 6244 --- [todo_java] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-25T12:11:59.420+05:30  INFO 6244 --- [todo_java] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-25T12:11:59.511+05:30  INFO 6244 --- [todo_java] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4499 ms
+2026-12-25T12:12:01.378+05:30  INFO 6244 --- [todo_java] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-25T12:12:01.515+05:30  INFO 6244 --- [todo_java] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.18.Final
+2026-12-25T12:12:02.459+05:30  INFO 6244 --- [todo_java] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-25T12:12:02.529+05:30  INFO 6244 --- [todo_java] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-25T12:12:03.419+05:30  INFO 6244 --- [todo_java] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@62f6185a
+2026-12-25T12:12:03.423+05:30  INFO 6244 --- [todo_java] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-25T12:12:03.709+05:30  INFO 6244 --- [todo_java] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/todo_system_kec?createDatabaseIfNotExist=true&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: todo_system_kec/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-25T12:12:05.469+05:30  INFO 6244 --- [todo_java] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-25T12:12:05.633+05:30  INFO 6244 --- [todo_java] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-25T12:12:05.848+05:30  INFO 6244 --- [todo_java] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-25T12:12:07.302+05:30  INFO 6244 --- [todo_java] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-25T12:12:07.342+05:30  INFO 6244 --- [todo_java] [           main] c.example.todo_java.TodoJavaApplication  : Started TodoJavaApplication in 13.767 seconds (process running for 15.413)
